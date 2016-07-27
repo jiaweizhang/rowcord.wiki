@@ -9,7 +9,7 @@ Instructions to get your dev environment running are found here.
 3. Postgres 9.4+
 4. IntelliJ 16 (optional)
 5. [Swagger Editor](http://swagger.io/swagger-editor/) (local)
-** Go into `server.js` to change the port from the default `8080` (Java Spring conflict) to `8081`
+    1. Go into `server.js` to change the port from the default `8080` (Java Spring conflict) to `8081`
 
 ## Database setup
 
