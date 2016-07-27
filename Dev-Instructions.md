@@ -7,7 +7,7 @@ Instructions to get your dev environment running are found here.
 1. Java 8
 2. Gradle 2.10+
 3. Postgres 9.4+
-4. [IntelliJ 16]
+4. IntelliJ 16 (optional)
 5. [Swagger Editor](http://swagger.io/swagger-editor/) (local)
 
 ## Database setup
