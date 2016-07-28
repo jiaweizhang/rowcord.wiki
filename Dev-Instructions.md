@@ -18,8 +18,8 @@ Instructions to get your dev environment running are found here.
 ## Database setup
 
 1. Create database `test` with user `postgres` (password `password`) (Swagger endpoint coming soon)
-2. Hit the `/api/admin/dbup` endpoint to upgrade (Swagger endpoint coming soon)
-3. Hit the `/api/admin/dbdown` endpoint to downgrade (wipe) (Swagger endpoint coming soon)
+2. Hit the `/api/admin/dbup` endpoint to upgrade (Swagger UI endpoint exists)
+3. Hit the `/api/admin/dbdown` endpoint to downgrade (wipe) (Swagger UI endpoint exists)
 
 ## Testing
 
@@ -27,4 +27,5 @@ Instructions to get your dev environment running are found here.
 2. Run Integration Tests (coming soon)
 3. Manual endpoint testing using Swagger Editor
 4. Manual endpoint testing using Swagger UI 
-    1. http://localhost:8080/swagger-ui.html
+    1. Run the Application
+    2. http://localhost:8080/swagger-ui.html
