@@ -25,4 +25,6 @@ Instructions to get your dev environment running are found here.
 
 1. Run Unit Tests
 2. Run Integration Tests (coming soon)
-3. Manual endpoint testing using Swagger
+3. Manual endpoint testing using Swagger Editor
+4. Manual endpoint testing using Swagger UI 
+    1. http://localhost:8080/swagger-ui.html
