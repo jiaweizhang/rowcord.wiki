@@ -12,10 +12,10 @@ Instructions to get your dev environment running are found here.
     1. Using 9.6 Beta 3
 4. IntelliJ 15+ (optional)
     1. Using IntelliJ 16.1
-5. [Swagger Editor](http://swagger.io/swagger-editor/) (local)
+5. [Swagger Editor](https://github.com/jiaweizhang/swagger-editor) (local)
     1. `npm install`
     2. `npm start`
-    3. `http://localhost:8081`
+    3. [http://localhost:8081](http://localhost:8081)
 
 ## Database setup
 
